@@ -1,6 +1,6 @@
 # Docx To Xlsx
 
-![App Icon](Icons/App.ico)
+!\[App Icon]\(Icons/App.ico null)
 
 ## 中文
 
@@ -34,7 +34,7 @@
 ### 系统要求
 
 - Windows操作系统
-- .NET 9.0
+- .NET 10.0
 
 ### 许可证
 
@@ -72,7 +72,7 @@ This is a simple-to-use WPF desktop application that can convert Word documents 
 ### System Requirements
 
 - Windows Operating System
-- .NET 9.0
+- .NET 10.0
 
 ### License
 
