@@ -48,3 +48,7 @@ coverage/
 
 # Native libraries
 runtimes/
+
+# Documentation files
+PRD.md
+TDD.md
